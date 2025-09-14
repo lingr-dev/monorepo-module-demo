@@ -3,12 +3,11 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "module": "./dist/demo-lib.js",
+  "module": "./dist/demo-lib.es.js",
   "main": "./dist/demo-lib.umd.cjs",
   "exports": {
     ".": {
-      "type": "./dist/demo-lib.d.ts",
-      "import": "./dist/demo-lib.js",
+      "import": "./dist/demo-lib.es.js",
       "require": "./dist/demo-lib.umd.cjs"
     }
   },

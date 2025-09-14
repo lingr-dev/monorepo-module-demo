@@ -15,6 +15,7 @@ export default defineConfig({
         core: fileURLToPath(new URL("./src/index.js", import.meta.url)),
       },
       name: "demo-lib",
+      fileName: (format) => `demo-lib.${format}.js`,
     },
     sourceMap: true,
     minify: false,
